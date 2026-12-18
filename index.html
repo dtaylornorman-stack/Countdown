@@ -286,13 +286,13 @@ state.elapsedBase=0;
 state.epoch=Date.now();
 save();
 draw();
-$('status').textContent='Reset to starting amount.'
+$('status').textContent=''
 });
 
 $('full').addEventListener('click',()=>{
 if(document.fullscreenElement)document.exitFullscreen();
 else document.documentElement.requestFullscreen?.().catch(()=>{
-$('status').textContent='Fullscreen unavailable in this browser.'
+$('status').textContent=''
 })
 });
 
