@@ -69,7 +69,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #f66;outline-offset:2
 
 <div class="controls" id="settings" hidden>
 <label class="field">Starting amount (£)
-<input type="number" id="initial" min="0" max="999999.99" step="0.01" value="1000">
+<input type="number" id="initial" min="0" max="999999.99" step="0.01" value="0">
 </label>
 <label class="field">Decrease (£/minute)
 <input type="number" id="rate" min="0" max="1000000" step="0.01" value="5">
@@ -253,9 +253,7 @@ showtime:$('showtime').checked
 });
 
 save();
-draw();
-$('status').textContent='Countdown restarted with updated settings.'
-});
+
 
 $('negative').addEventListener('change',()=>{
 state.negative=$('negative').checked;
