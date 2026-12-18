@@ -1,5 +1,5 @@
 
-const CACHE = 'countdown-v1';
+const CACHE = 'countdown-v2';
 const FILES = [
   '/Countdown/',
   '/Countdown/index.html',
